@@ -72,7 +72,7 @@ Self-contained zips on the Releases page, unpack and run `ProfileDesk.exe`.
 From source:
 
     dotnet build src/ProfileDesk.sln
-    src\ProfileDesk\bin\Debug\net8.0-windows\ProfileDesk.exe
+    src\ProfileDesk.App\bin\Debug\net8.0-windows\ProfileDesk.exe
 
 Windows 10/11 x64. .NET 8 when building. Chrome and GOST are optional, only
 for browsing.
