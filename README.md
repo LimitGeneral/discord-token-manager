@@ -1,4 +1,4 @@
-# discord-token-manager
+# Discord token manager
 
 ![.NET 8](https://img.shields.io/badge/.NET-8.0-512BD4)
 ![Windows](https://img.shields.io/badge/Windows-10%2F11-0078D6)
